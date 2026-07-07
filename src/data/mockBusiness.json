@@ -1,0 +1,155 @@
+{
+  "business": {
+    "name": "Brew & Co",
+    "category": "Coffee Shop",
+    "address": "423 West 43rd Street, New York, NY 10036",
+    "hours": {
+      "monday": "7:00 AM - 6:00 PM",
+      "tuesday": "7:00 AM - 6:00 PM",
+      "wednesday": "7:00 AM - 6:00 PM",
+      "thursday": "7:00 AM - 6:00 PM",
+      "friday": "7:00 AM - 7:00 PM",
+      "saturday": "8:00 AM - 7:00 PM",
+      "sunday": "8:00 AM - 5:00 PM"
+    }
+  },
+  "metrics": {
+    "overallRating": 4.1,
+    "totalReviews": 142
+  },
+  "reviews": [
+    {
+      "id": "rev_001",
+      "reviewerName": "Sarah Jenkins",
+      "rating": 5,
+      "text": "Best oat milk latte in Hell's Kitchen! The barista with the tattoos is always so friendly. Highly recommend the avocado toast too.",
+      "date": "2026-07-02T08:30:00Z",
+      "responded": false
+    },
+    {
+      "id": "rev_002",
+      "reviewerName": "Mark D.",
+      "rating": 1,
+      "text": "Waited 20 minutes for a simple black coffee while the staff was chatting. Tables were dirty. Not coming back.",
+      "date": "2026-06-28T14:15:00Z",
+      "responded": false
+    },
+    {
+      "id": "rev_003",
+      "reviewerName": "Elena Rostova",
+      "rating": 4,
+      "text": "Great coffee but wifi is really spotty. Good place to read, bad place to work.",
+      "date": "2026-06-25T10:00:00Z",
+      "responded": false
+    },
+    {
+      "id": "rev_004",
+      "reviewerName": "Jason Wu",
+      "rating": 5,
+      "text": "Always consistent. Their cold brew is my daily fuel.",
+      "date": "2026-06-15T09:45:00Z",
+      "responded": true,
+      "responseText": "Thanks Jason! We love seeing you every morning. - The Brew & Co Team"
+    },
+    {
+      "id": "rev_005",
+      "reviewerName": "Anonymous Local",
+      "rating": 3,
+      "text": "It's okay. Pastries are usually stale by 2pm. Coffee is decent.",
+      "date": "2026-06-12T15:20:00Z",
+      "responded": false
+    },
+    {
+      "id": "rev_006",
+      "reviewerName": "Tanya H.",
+      "rating": 1,
+      "text": "They closed 15 minutes early yesterday and wouldn't let me in even though people were still sitting inside! Ridiculous.",
+      "date": "2026-06-10T18:05:00Z",
+      "responded": false
+    },
+    {
+      "id": "rev_007",
+      "reviewerName": "Greg Thompson",
+      "rating": 5,
+      "text": "Hidden gem. The pour-over Ethiopian blend is phenomenal.",
+      "date": "2026-05-22T11:30:00Z",
+      "responded": true,
+      "responseText": "We're so glad you enjoyed the Ethiopian blend, Greg! It's a staff favorite too."
+    },
+    {
+      "id": "rev_008",
+      "reviewerName": "Chloe B.",
+      "rating": 3,
+      "text": "Cute atmosphere but way overpriced for what it is. $7 for a cappuccino?",
+      "date": "2026-05-18T13:40:00Z",
+      "responded": false
+    }
+  ],
+  "posts": [
+    {
+      "id": "post_001",
+      "title": "Summer Menu is Here!",
+      "content": "Try our new lavender iced latte and lemon blueberry scones. Perfect for the hot weather!",
+      "date": "2026-06-01T10:00:00Z",
+      "isOlderThan7Days": true
+    },
+    {
+      "id": "post_002",
+      "title": "Holiday Hours",
+      "content": "We will be closing at 2PM on Memorial Day so our staff can enjoy the holiday with their families.",
+      "date": "2026-05-20T12:00:00Z",
+      "isOlderThan7Days": true
+    },
+    {
+      "id": "post_003",
+      "title": "New Roaster Alert",
+      "content": "We are proud to announce we are now serving beans from Brooklyn Roasting Company!",
+      "date": "2026-04-15T09:00:00Z",
+      "isOlderThan7Days": true
+    },
+    {
+      "id": "post_004",
+      "title": "Latte Art Throwdown",
+      "content": "Come watch our baristas compete this Friday at 7PM. Free entry!",
+      "date": "2026-03-10T14:30:00Z",
+      "isOlderThan7Days": true
+    },
+    {
+      "id": "post_005",
+      "title": "Valentine's Day Special",
+      "content": "Buy one get one free on all mocha drinks today for you and your sweetheart.",
+      "date": "2026-02-14T08:00:00Z",
+      "isOlderThan7Days": true
+    }
+  ],
+  "questionsAndAnswers": [
+    {
+      "id": "qa_001",
+      "question": "Do you offer gluten-free pastries?",
+      "askedBy": "Maria S.",
+      "askedDate": "2026-06-29T10:15:00Z",
+      "answer": null
+    },
+    {
+      "id": "qa_002",
+      "question": "Is this place dog friendly?",
+      "askedBy": "John D.",
+      "askedDate": "2026-06-15T14:20:00Z",
+      "answer": null
+    },
+    {
+      "id": "qa_003",
+      "question": "Do you sell whole coffee beans by the bag?",
+      "askedBy": "Kevin R.",
+      "askedDate": "2026-05-10T09:30:00Z",
+      "answer": "Yes! We sell 12oz bags of our house blend and rotating single origins."
+    },
+    {
+      "id": "qa_004",
+      "question": "Can I rent the space for a private event?",
+      "askedBy": "Lisa W.",
+      "askedDate": "2026-04-02T16:45:00Z",
+      "answer": "Please email us at info@brewandco.com for private event inquiries."
+    }
+  ]
+}
