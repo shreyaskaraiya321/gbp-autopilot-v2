@@ -8,7 +8,7 @@ async function fetchWithRetry(url, options, maxRetries = 3) {
   while (attempt < maxRetries) {
     try {
       const response = await fetch(url, options);
-      
+
       // Handle rate limits explicitly
       if (response.status === 429) {
         attempt++;
@@ -42,21 +42,21 @@ async function fetchWithRetry(url, options, maxRetries = 3) {
 
 function buildPrompt(task, context) {
   const baseInstructions = "Return your response strictly as a clean, parseable JSON object without markdown formatting (do not wrap in ```json).";
-  
+
   switch (task) {
     case 'generate_post':
       return `You are an expert social media manager for a local business. Based on the following context about the business and current events (season, etc.), generate 3 distinct, engaging Google Business Profile posts. Each post MUST be short and include: 1) A catchy hook, 2) A compelling offer or update, 3) A clear Call To Action (CTA). \n\nContext:\n${JSON.stringify(context)}\n\nCurrent Date: ${new Date().toISOString().split('T')[0]}\n\n${baseInstructions} Format: { "posts": ["post 1 text...", "post 2 text...", "post 3 text..."] }`;
-      
-      
+
+
     case 'respond_review':
       return `You are a courteous customer service representative for a local business. Write a professional, empathetic response to the following customer review. If it's a negative review, apologize and offer a path to resolution. If it's positive, express gratitude.\n\nContext:\n${JSON.stringify(context)}\n\n${baseInstructions} Format: { "responseText": "..." }`;
-      
+
     case 'answer_question':
       return `You are the knowledgeable owner of a local business. Provide a helpful, clear, and concise answer to the following customer question based on the business details.\n\nContext:\n${JSON.stringify(context)}\n\n${baseInstructions} Format: { "answerText": "..." }`;
-      
+
     case 'weekly_digest':
       return `You are a friendly AI assistant for a local business owner. Based on the following session activity and metrics, write a short, friendly WhatsApp-style message (2-3 sentences max) summarizing what was accomplished today on their Google Business Profile and a quick encouraging word.\n\nContext:\n${JSON.stringify(context)}\n\n${baseInstructions} Format: { "message": "..." }`;
-      
+
     default:
       throw new Error(`Unknown task type: ${task}`);
   }
@@ -90,8 +90,8 @@ export default async function handler(req, res) {
 
   try {
     const prompt = buildPrompt(task, context);
-    
-    const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${apiKey}`;
+
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`;
     const payload = {
       contents: [{
         parts: [{ text: prompt }]
@@ -115,7 +115,7 @@ export default async function handler(req, res) {
     }
 
     const rawText = data.candidates[0].content.parts[0].text;
-    
+
     // Parse the JSON. We requested response_mime_type: "application/json", so it should be valid JSON.
     const jsonResponse = JSON.parse(rawText);
 
